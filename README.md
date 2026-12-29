@@ -8,3 +8,4 @@ The site reads this list and always offers the highest version of each app. To r
 | --- | --- |
 | cash | 79186f9ce8ca6c0d7d6ad72efd2348cadde13d048232e730ed93c25acc41aad1 |
 | islam | c301252fb9afe38753d77fe5cf42c5a6b8c6d529d021a82dc416fada26359f5f |
+| auto | 58ac436caadb416560fee7311c494bb7bfff9ae84576ef55949aa17e652bfaef |
